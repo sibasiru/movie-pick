@@ -1,4 +1,5 @@
 import { reviews } from "../data/reviews";
+import { Average } from "../util/math";
 
 const cardClass = "flex flex-col gap-2 p-5 rounded-xl bg-[#0d1222] border border-[#252b3b]";
 
@@ -7,9 +8,7 @@ function reviewList() {
     <section id="reviews" className="max-w-[952px] mx-auto px-5 py-10">
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-xl font-bold text-white border-l-4 border-[#ffbd35] pl-3">관객 리뷰 </h2>
-        <span className="px-3 py-1 rounded-full bg-[#ffbd35]/10 text-[#ffbd35] text-sm font-bold">
-          ★ 평균 {(reviews.reduce((sum, review) => sum + review.rating, 0) / reviews.length).toFixed(2)}
-        </span>
+        <span className="px-3 py-1 rounded-full bg-[#ffbd35]/10 text-[#ffbd35] text-sm font-bold">★ 평균 {}</span>
       </div>
 
       <div className="flex flex-col gap-3">

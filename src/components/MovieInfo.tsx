@@ -1,5 +1,9 @@
-import { movies } from "../data/movies";
-function movieInfo() {
+import type { Movie } from "../types";
+
+type MovieInfoProps = {
+  movies: Movie[];
+};
+function movieInfo({ movies }: MovieInfoProps) {
   return (
     <section id="movies" className="bg-gradient-to-b from-[#1a1f35] to-[#050817] border-b border-[#252b3b]">
       <div className="max-w-[952px] mx-auto px-5 pt-14 pb-12">
